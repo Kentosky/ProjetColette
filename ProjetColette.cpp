@@ -2,11 +2,13 @@
 //
 
 #include "ProjetColette.h"
+#include <iostream>
+#include <string>
 
 using namespace std;
 
 int main()
 {
-	cout << "Hello CMake." << endl;
+	cout << "Colette >> tout" << endl;
 	return 0;
 }
