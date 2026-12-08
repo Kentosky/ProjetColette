@@ -3,7 +3,7 @@
 #
 
 # Ajoutez une source à l'exécutable de ce projet.
-add_executable (ProjetColette "ProjetColette.cpp" "ProjetColette.h")
+add_executable (ProjetColette "ProjetColette.cpp" "ProjetColette.h" "Compte.cpp" "Compte.h")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET ProjetColette PROPERTY CXX_STANDARD 20)
